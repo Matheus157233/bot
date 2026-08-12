@@ -10,6 +10,7 @@ DEFAULT_SITES = [
     {"name": "caixa_basico", "url": "https://dashboard-caixa-basico.streamlit.app/", "username": "demo_basico", "password": "demo123"},
     {"name": "caixa_medium", "url": "https://dashboard-caixa-medium.streamlit.app/", "username": "demo_pro", "password": "demo456"},
     {"name": "data_byte", "url": "https://data-byte-projeto-do-ano.streamlit.app/", "username": "demo_pro", "password": "demo456"},
+    {"name": "data_byte", "url": "https://dashboard-caixa-empresarial-sauro.streamlit.app/", "username": "SAURO", "password": "SAURO1234"},
 ]
 
 
